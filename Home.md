@@ -1,2 +1,1 @@
-CS 111-Operating Systems  
-Winter 2016
+Projected completed winter of 2016.
